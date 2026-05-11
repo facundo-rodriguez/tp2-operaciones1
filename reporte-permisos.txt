@@ -1,0 +1,25 @@
+============================================
+ AUDITORÍA DE PERMISOS sáb 09 may 2026 01:04:17 -03
+============================================
+
+--- Usuario y grupo ---
+ [OK] Usuario 'devops-deploy' existe
+ [OK] uid=1001(devops-deploy) gid=1003(devops-deploy) groups=1003(devops-deploy),1002(deploy-team)
+ [OK] Grupo 'deploy-team' existe
+
+--- Permisos de directorios ---
+ [OK] /opt/deploy-app/scripts → 750 (esperado: 750)
+ [OK] /opt/deploy-app/logs → 770 (esperado: 770)
+ [OK] /opt/deploy-app/config → 750 (esperado: 750)
+
+--- Pruebas funcionales ---
+ [OK] Puede LEER config
+ [OK] No puede ESCRIBIR config (correcto)
+ [OK] Puede ESCRIBIR logs
+
+--- Privilegios sudo ---
+ [OK] Sin privilegios sudo (correcto)
+
+============================================
+Auditoría completada: /home/facundo/operaciones1/devops-TP02/reporte-permisos.txt
+============================================
